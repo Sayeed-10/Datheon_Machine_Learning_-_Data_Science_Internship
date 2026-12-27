@@ -47,6 +47,31 @@ Install the required libraries using:
 
 Open the Jupyter Notebook and run all cells.
 
-### Internship
-Datheon Machine Learning & Data Science Internship
-Batch 01
+## Task 2: California Housing Price Prediction
+
+### Project Overview
+This project predicts median house values using Machine Learning Regression models.
+
+### Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+### Project Workflow
+1. Load California Housing Dataset.
+2. Perform Exploratory Data Analysis.
+3. Handle Missing Values.
+4. Perform Feature Engineering.
+5. Encode Categorical Features.
+6. Apply Feature Scaling.
+7. Train OLS, Ridge and Lasso Regression Models.
+8. Use GridSearchCV for Hyperparameter Tuning.
+9. Evaluate Models using RMSE, MAE and R².
+10. Visualize Predictions and Residuals.
+
+### Project Files
+- Task2_California_Housing_Regression.ipynb
+- housing.csv
